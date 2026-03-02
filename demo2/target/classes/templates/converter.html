@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Конвертер валют</h2>
+<form action="/convert" method="post">
+    <input type="number" name="amount" placeholder="Сумма" required>
+    <select name="from">
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+        <option value="RUB">RUB</option>
+    </select>
+    <span> в </span>
+    <select name="to">
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+        <option value="RUB">RUB</option>
+    </select>
+    <button type="submit">Перевести</button>
+</form>
+</body>
+</html>
